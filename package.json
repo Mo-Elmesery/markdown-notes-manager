@@ -1,0 +1,22 @@
+{
+  "name": "markdown-notes-manager",
+  "version": "1.0.0",
+  "description": "CLI tool to manage Markdown notes",
+  "main": "cli.js",
+  "bin": {
+    "notes": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js"
+  },
+  "dependencies": {
+    "commander": "^11.1.0"
+  },
+  "keywords": [
+    "notes",
+    "markdown",
+    "cli"
+  ],
+  "author": "Mo-Elmesery",
+  "license": "MIT"
+}
