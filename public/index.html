@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Notes Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Markdown Notes Manager</h1>
+            <p class="subtitle">Organize your thoughts with style</p>
+        </header>
+
+        <div class="main-content">
+            <div class="add-note-section">
+                <h2 class="section-title">Add New Note</h2>
+                <form id="noteForm">
+                    <div class="form-group">
+                        <input type="text" id="title" placeholder="Note title..." required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="content" placeholder="Write your note here..." rows="5" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="tags" placeholder="Tags (comma-separated)..." required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Add Note</button>
+                </form>
+            </div>
+
+            <div class="search-section">
+                <h2 class="section-title">Search Notes</h2>
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search by title, content, or tags..." class="search-input">
+                    <button id="searchBtn" class="btn btn-secondary">Search</button>
+                </div>
+            </div>
+
+            <div class="notes-list-section">
+                <h2 class="section-title">Your Notes</h2>
+                <div id="notesList" class="notes-list">
+                    <div class="empty-state">
+                        <p>No notes yet. Add your first note above!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
